@@ -1,0 +1,18 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<!-- YouTube Video Player -->
+<div id="YouTube_Video" style="width: 100%">
+    <h2 id="myAnimation" onclick="myMove()">Taylor Swift - Love Story</h2>
+</div>
+<div align="center">
+    <iframe id="iframeVideo" width="560" height="315" src="https://www.youtube.com/embed/8xg3vE8Ie_E?si=KmqJx1YZ7QeosYEZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
